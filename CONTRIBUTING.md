@@ -13,12 +13,10 @@ If markdown in this repository conflicts with GitHub state, GitHub wins.
 
 ## Before You Edit
 
-For non-trivial work:
-1. Search for an existing GitHub issue.
-2. Reuse it or create a new issue.
-3. Ensure the issue has a milestone.
-4. Use `Backlog` when no thematic milestone fits.
-5. Create a branch before editing.
+1. Follow the issue rule in [AGENTS.md](AGENTS.md): no work and no PR without a GitHub issue.
+2. Ensure the issue has a milestone.
+3. Use `Backlog` when no thematic milestone fits.
+4. Create a branch before editing.
 
 Canonical branch format:
 
@@ -26,7 +24,7 @@ Canonical branch format:
 <actor>/<type>/<scope>/<task>-<id>
 ```
 
-Do not implement non-trivial work directly on `main`.
+Do not work directly on `main`.
 
 ## Canonical Prompt Vocabulary
 
@@ -67,7 +65,7 @@ If a command cannot run locally, document the reason in the PR.
 
 ## Pull Request Expectations
 
-- Link an issue.
+- Link the issue with `Closes #<id>`, or `Part of #<id>` when more PRs follow. The `issue-rule` check enforces it.
 - Confirm milestone usage (`Backlog` if needed).
 - Keep scope aligned to the linked issue.
 - Ensure required checks pass before merge.

@@ -7,8 +7,8 @@ It is built with Electron, React, TypeScript, and SQLite.
 
 Read [CONTRIBUTING.md](./CONTRIBUTING.md) before making changes.
 
-For non-trivial work:
-1. Use or create a GitHub issue.
+For any change:
+1. Use or create a GitHub issue. The issue rule in [AGENTS.md](./AGENTS.md) says when a small docs fix needs none.
 2. Ensure the issue has a milestone (`Backlog` when no themed milestone fits).
 3. Create a branch with the canonical format from `CONTRIBUTING.md`.
 4. Open a pull request using the PR template.
